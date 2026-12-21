@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">RESILIFY Mobile</string>
+    <string name="app_subtitle">Automatic Digital Screen-Time &amp; Resilience Assistant</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome to RESILIFY</string>
+    <string name="welcome_description">Automatically collect Android screen-time metrics and securely synchronize them with your RESILIFY web dashboard to improve focus and digital wellbeing.</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Authentication & Pairing -->
+    <string name="auth_title">Connect to Your Account</string>
+    <string name="auth_subtitle">Sign in or enter a device pairing code generated on the RESILIFY website</string>
+    <string name="tab_login">Direct Sign In</string>
+    <string name="tab_pairing">Pairing Code</string>
+    <string name="email_hint">University Email</string>
+    <string name="password_hint">Password</string>
+    <string name="server_url_hint">API Server URL</string>
+    <string name="pairing_code_hint">6-Digit Pairing Code</string>
+    <string name="btn_login">Authenticate Device</string>
+    <string name="btn_pair">Pair With Account</string>
+    
+    <!-- Permissions -->
+    <string name="permission_title">Usage Access Required</string>
+    <string name="permission_desc">RESILIFY Mobile uses Android\'s UsageStatsManager to monitor foreground application durations. It never reads private messages, notifications, passwords, or personal content.</string>
+    <string name="btn_grant_usage">Grant Usage Access</string>
+    <string name="permission_status_granted">Permission Granted</string>
+    <string name="permission_status_missing">Permission Required</string>
+
+    <!-- Notifications -->
+    <string name="channel_limits_name">Screen-Time Limit Alerts</string>
+    <string name="channel_limits_desc">Notifies you when daily foreground usage reaches or exceeds your configured app limits.</string>
+    <string name="notif_permission_title">Notification Alerts (Android 13+)</string>
+    <string name="notif_permission_desc">Allow notifications so RESILIFY can alert you in the shade and lock screen when an app exceeds its daily limit.</string>
+    <string name="btn_allow_notifications">Allow Notifications</string>
+    <string name="btn_open_notif_settings">Open Notification Settings</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="today_screen_time">Today\'s Screen Time</string>
+    <string name="btn_sync_now">Sync Now</string>
+    <string name="last_synced">Last Synced</string>
+    <string name="sync_status_connected">Connected &amp; Tracking</string>
+    <string name="sync_status_offline">Offline Mode (Cached Locally)</string>
+    
+    <!-- App Usage -->
+    <string name="apps_title">App-Wise Screen Time</string>
+    <string name="top_apps_title">Top Most-Used Apps</string>
+    <string name="no_usage_data">No screen-time usage recorded today yet.</string>
+    
+    <!-- Sync Status -->
+    <string name="sync_screen_title">Synchronization Status</string>
+    <string name="pending_sync_records">Pending Offline Records: %1$d</string>
+    
+    <!-- Settings & Privacy -->
+    <string name="settings_title">Settings &amp; Privacy</string>
+    <string name="btn_disconnect">Disconnect Device</string>
+    <string name="btn_delete_data">Delete Local &amp; Mobile Data</string>
+    <string name="privacy_guarantee">🔒 RESILIFY Mobile accesses only foreground application durations using Android UsageStatsManager. No messages, keystrokes, browsing history, or personal contents are ever collected.</string>
+</resources>

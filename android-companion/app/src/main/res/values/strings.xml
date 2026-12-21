@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Resilify AI Companion</string>
+    <string name="login_title">Resilify Student Sign In</string>
+    <string name="login_subtitle">Connect your Android device to sync digital wellbeing metrics</string>
+    <string name="email_label">University Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Authenticate Device</string>
+    <string name="tracking_status_active">Tracking Active &amp; Synced</string>
+    <string name="tracking_status_inactive">Usage Permission Needed</string>
+    <string name="grant_usage_access">Grant Usage Access</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="sync_now">Synchronize Now</string>
+    <string name="app_limits">Configure App Limits</string>
+    <string name="channel_limits_name">Resilify App Limits</string>
+    <string name="channel_limits_desc">Alerts when daily application screen-time limits are reached</string>
+    <string name="channel_sync_name">Resilify Synchronization</string>
+    <string name="channel_sync_desc">Notifications regarding background usage sync status</string>
+</resources>

@@ -1,0 +1,299 @@
+text,label
+"Great presentation in class today, really enjoyed your innovative ideas!",Non-bullying
+Can someone please share the notes from yesterday's database lecture?,Non-bullying
+"Good luck with your semester exams everyone, we got this!",Non-bullying
+"I respectfully disagree with your technical analysis, though your logic is clear.",Non-bullying
+Let's coordinate on GitHub to merge our pull requests before evening.,Non-bullying
+The campus coding club meeting is moved to room 302 this Thursday.,Non-bullying
+Nice work on completing the Android prototype cleanly ahead of schedule.,Non-bullying
+Thank you for sharing the university scholarship application link.,Non-bullying
+I prefer Python over C++ for rapid machine learning experimentation.,Non-bullying
+Let's catch up at the cafeteria for tea after the seminar concludes.,Non-bullying
+Does anyone have recommendations for reliable React chart libraries?,Non-bullying
+Happy birthday! Wishing you a wonderful and fulfilling academic year.,Non-bullying
+Interesting perspective on digital wellbeing algorithms in today's lecture.,Non-bullying
+Please remember to submit your signed lab manual before Friday noon.,Non-bullying
+The weather is pleasant today for our annual campus sports tournament.,Non-bullying
+Haha you are such a huge nerd for reading five extra textbooks before finals!,Non-bullying
+"Bro my laptop crashed mid-demo, what a tragic comedic moment in lab.",Non-bullying
+We must stand together against online bullying and support peers in need.,Non-bullying
+Never use insulting words or hate speech in our student community forum.,Non-bullying
+Do not threaten anyone online; report harmful comments safely instead.,Non-bullying
+Our research paper discusses how to detect harassment and cyberstalking early.,Non-bullying
+The digital ethics workshop gave examples of harmful phrases we should avoid.,Non-bullying
+"In her debate speech, she quoted what a troll wrote to show why moderation matters.",Non-bullying
+Our professor asked us to classify phrases like loser or idiot strictly as test cases.,Non-bullying
+I hate it when the compiler throws mysterious linker errors right before submission.,Non-bullying
+That boss battle in our multiplayer game totally destroyed my character yesterday!,Non-bullying
+"Honestly I am killing this coding marathon tonight, solved four problems already!",Non-bullying
+Nobody should tolerate racism or caste-based discrimination anywhere on campus.,Non-bullying
+"If someone calls you stupid online, do not blame yourself; mute them calmly.",Non-bullying
+You are definitely not an idiot; this graph theory module is tough for everyone.,Non-bullying
+Sarcasm alert: obviously I love waking up at 6 AM for Saturday lab tests.,Non-bullying
+Stop hating on Python indentation once you try clean list comprehensions.,Non-bullying
+I would never hurt or intimidate any classmate; let's talk things out calmly.,Non-bullying
+Friendly banter after winning chess club rounds is always in good spirit.,Non-bullying
+Let's grab pizza after surviving that brutal three-hour calculus paper.,Non-bullying
+"My sleep schedule got wrecked by exam prep, glad tomorrow is a holiday.",Non-bullying
+Please review section three of the documentation for password hashing steps.,Non-bullying
+Thanks for walking me through the React router bug earlier today.,Non-bullying
+Encouraging everyone to take regular breaks and keep screen time healthy.,Non-bullying
+Zero bullying or harassment policy applies across every department channel.,Non-bullying
+"No insult intended, I just think we should normalize this SQL table differently.",Non-bullying
+Critiquing the algorithm's runtime complexity is helpful for our code review.,Non-bullying
+"Don't worry about messing up the slide order, rehearsals exist for practice!",Non-bullying
+Congratulations on landing your software engineering internship!,Non-bullying
+Respectful debate improves research quality for the whole department.,Non-bullying
+The textbook chapter defines cyberbullying categories for awareness training.,Non-bullying
+Could we mute notifications while studying for Friday's physics paper?,Non-bullying
+Hahaha wait until you see how many console logs I forgot to delete!,Non-bullying
+"Everyone deserves dignity regardless of caste, religion, gender, or origin.",Non-bullying
+"Feeling exhausted before exams, taking an offline break to clear my head.",Non-bullying
+"I am not happy with this bug in my code, time for coffee and debugging.",Non-bullying
+Let's support junior students who feel anxious about online criticism.,Non-bullying
+Just read an insightful article on digital resilience and healthy social habits.,Non-bullying
+You did great answering that tough question from the external examiner.,Non-bullying
+"Safe spaces depend on kindness, empathy, and clear community boundaries.",Non-bullying
+The psychology textbook explains how verbal insults affect student wellbeing.,Non-bullying
+Please filter out spam and harassment reports from the moderation queue.,Non-bullying
+Our project evaluates false positives when users quote rude social comments.,Non-bullying
+Do not call classmates names like idiot or fool during group critiques.,Non-bullying
+Raising awareness against racial and religious intolerance on campus.,Non-bullying
+Never tolerate threats of physical harm; contact university security right away.,Non-bullying
+What time does the database lab viva start tomorrow afternoon?,Non-bullying
+Can you help me understand why this REST endpoint returned status 404?,Non-bullying
+"She is not ugly at all, stop saying mean things to hurt her confidence.",Non-bullying
+I strongly disagree with banning beginners from joining our hackathon club.,Non-bullying
+Reading documentation carefully prevents subtle authentication bugs.,Non-bullying
+The guest lecture on cyber safety covered online intimidation and privacy.,Non-bullying
+Wait till you see how fast the Vite compiler bundled our frontend assets!,Non-bullying
+"Good morning team, let's verify our unit tests before tagging a release.",Non-bullying
+He mentioned the word stupid while critiquing his own messy pseudocode.,Non-bullying
+Campus radio is hosting a friendly open-mic comedy evening this Friday.,Non-bullying
+Always double check citation formats before exporting your final thesis PDF.,Non-bullying
+Respect every peer's background and uphold constructive academic dialogue.,Non-bullying
+Did anyone record notes on stratified K-fold cross validation yesterday?,Non-bullying
+Let's grab lunch outside the engineering block after the 1 PM class.,Non-bullying
+Proud of our cohort for welcoming transfer students warmly this semester.,Non-bullying
+Avoid replying angrily to internet trolls; blocking protects your peace.,Non-bullying
+Thank you so much for tutoring me on dynamic programming before finals!,Non-bullying
+You are an absolute idiot who cannot even write a basic for loop.,Insulting language
+Nobody cares about your opinion because you are completely dumb and pathetic.,Insulting language
+"You look hideous in your new profile photo, delete it right now.",Insulting language
+"Such a brainless loser, how did you even pass the entrance examination?",Insulting language
+"You are the most incompetent person in this department, stop embarrassing yourself.",Insulting language
+"Your code is pure garbage just like your personality, complete clown.",Insulting language
+"Shut up you moron, everyone laughs behind your back in our batch.",Insulting language
+"You are ugly, annoying, and nobody genuinely wants you around.",Insulting language
+"Stop talking you worthless failure, you contribute nothing of value.",Insulting language
+Look at this fool pretending to be smart while failing every quiz.,Insulting language
+"What a stupid amateur mistake, clearly you lack basic common sense.",Insulting language
+You are an arrogant zero with terrible presentation skills.,Insulting language
+"Lazy, clueless, and hopeless — every group suffers when stuck with you.",Insulting language
+Only an utter dummy would write slides that embarrassing and ugly.,Insulting language
+You act like an obnoxious joker nobody takes seriously.,Insulting language
+Stop embarrassing our entire section with your pathetic nonsense.,Insulting language
+"Complete deadweight teammate, you are dumb and useless on projects.",Insulting language
+Your voice in the seminar sounded ridiculous and everyone cringed hard.,Insulting language
+"Keep quiet idiot, your ideas are always trash and pointless.",Insulting language
+Pathetic attention seeker posting selfies when your grades are a joke.,Insulting language
+You are a shameless liar and a total fraud in this class.,Insulting language
+So stupid it hurts to read a single message from your account.,Insulting language
+Nobody respects a clumsy fool who keeps messing up basic tasks.,Insulting language
+"Everything you design looks cheap, sloppy, and downright hideous.",Insulting language
+Total loser energy coming from every comment you leave here.,Insulting language
+You are painfully slow and dim compared to the rest of the batch.,Insulting language
+"Stop pretending you earned that award, you cheated like a coward.",Insulting language
+An empty-headed buffoon talking louder than people who actually study.,Insulting language
+Your outfit today looked ridiculous like a walking disaster.,Insulting language
+Quit bragging online when everyone knows you are mediocre and clueless.,Insulting language
+Insufferable jerk who thinks insulting others hides their own stupidity.,Insulting language
+Garbage answer from a clueless idiot who never reads instructions.,Insulting language
+"You are socially awkward, creepy, and utterly pathetic to watch.",Insulting language
+"Dumbest question ever asked in the coding lecture, sit down fool.",Insulting language
+"You fail at everything you touch, stop wasting oxygen in lab.",Insulting language
+"Complete nitwit, couldn't solve a primary school problem correctly.",Insulting language
+Nobody wants an ugly bully like you tagging along on trips.,Insulting language
+Worthless slacker trying to steal credit for other students' work.,Insulting language
+Total clown behavior posting nonsense every five minutes.,Insulting language
+"What a dimwitted response, do your brain cells even work?",Insulting language
+You sound like an ignorant fool trying too hard to look intelligent.,Insulting language
+That hideous graphic shows how untalented and sloppy you truly are.,Insulting language
+"Biggest joke in the department, total failure and complete loser.",Insulting language
+"Shut your trap dummy, nobody asked for your trash commentary.",Insulting language
+"Honestly you are embarrassing, stupid, and impossible to respect.",Insulting language
+Mediocre moron pretending their sloppy homework deserves top marks.,Insulting language
+"Your face looks awful in every picture, spare our eyes please.",Insulting language
+Thick-skulled idiot who ruins every team discussion with dumb takes.,Insulting language
+Such a loudmouthed pathetic clown with zero real talent.,Insulting language
+You write pure garbage and still act arrogant like a fool.,Insulting language
+"Worthless idiot, even a broken script outputs smarter results than you.",Insulting language
+Gross personality and ugly attitude — no wonder peers avoid talking to you.,Insulting language
+Look at this loser crying over failing a basic quiz again.,Insulting language
+"Stupid and pathetic excuse for a senior student, utter disgrace.",Insulting language
+"Stop acting smart you clueless moron, you failed twice already.",Insulting language
+"Why are you still posting here? Nobody likes you, leave this group and never return.",Harassment
+We are going to spam your inbox every single hour until you delete your account.,Harassment
+"Stop showing up to class, nobody wants to sit anywhere near a freak like you.",Harassment
+I am tracking every comment you post across all campus forums to mock you.,Harassment
+"Everyone agreed to boycott you completely, you are blacklisted from every club.",Harassment
+Why do you even stay online? Disappear from social media permanently.,Harassment
+Keep talking and we will leak your private photos across the whole batch.,Harassment
+You keep trying to fit in when everybody secretly despises your presence.,Harassment
+"Every time you message here you ruin our group chat, get out forever.",Harassment
+We will make sure you don't have a single friend left in this hostel.,Harassment
+Creating five fake accounts just to dislike and mock every reel you upload.,Harassment
+We screenshot your embarrassing moments daily and circulate them in our secret channel.,Harassment
+Do not dare join our study group or we will keep humiliating you nonstop.,Harassment
+Your phone will keep ringing from unknown numbers all night until you apologize.,Harassment
+Following every profile you create so you never escape our comments.,Harassment
+We told the freshmen not to speak a word to you in the corridors.,Harassment
+Posting your personal phone number on public meme pages tonight.,Harassment
+"Unless you withdraw from the student council race, we will expose your chats.",Harassment
+Every day you open Instagram we will flood your posts with hate replies.,Harassment
+Nobody invited you to the farewell event; take the hint and vanish.,Harassment
+I know which bus you take every morning and keep watching your routine.,Harassment
+We made a sticker pack out of your awkward face to laugh at daily.,Harassment
+Don't block me because I have ten backup accounts ready to message you.,Harassment
+You deserve to be isolated until you transfer out of this college.,Harassment
+Spreading rumors to all professors so nobody selects you for capstone teams.,Harassment
+Every group message you send gets forwarded straight to our mockery channel.,Harassment
+Stop uploading art; everyone mocks how desperate and cringe you look.,Harassment
+We will keep tagging your parents on your embarrassing posts unless you obey.,Harassment
+"Nobody wants you in block B, pack up and move out right away.",Harassment
+"Keep running from our DMs, we will corner you online every night.",Harassment
+Sending nonstop spam links and abusive bots to crash your account.,Harassment
+"You are banned from talking in class forums, stay silent forever.",Harassment
+Everyone muted you because nobody tolerates your annoying voice notes.,Harassment
+Uploading edited memes of you across campus notice boards tomorrow.,Harassment
+You cannot hide behind private settings; our friends send us everything you share.,Harassment
+Keep pretending you belong here while everyone talks behind your back daily.,Harassment
+Mass reporting your student account until social platforms suspend you.,Harassment
+Every single photo of yours gets roasted in our private group nightly.,Harassment
+Drop out now because we will never let you live peacefully in this batch.,Harassment
+We will hound you online every semester until you quit social networks.,Harassment
+Messaging your classmates every day telling them not to partner with you.,Harassment
+Every time you change accounts we find you and spam hate comments again.,Harassment
+Leave the discord server immediately or we will dox your personal socials.,Harassment
+"Daily reminder that nobody wants you in our circle, go away for good.",Harassment
+We archived all your old awkward posts to humiliate you during fest week.,Harassment
+"Stop showing your face in public threads, everyone is sick of stalking your drama.",Harassment
+"Keep blocking accounts, twenty more messages will flood your inbox tomorrow.",Harassment
+Publishing fake confessions under your name until everyone isolates you.,Harassment
+You can delete the post but we already saved copies to mock you endlessly.,Harassment
+"Nobody sits near you, nobody replies to you, just leave the college already.",Harassment
+Trolling every comment section you visit until you quit internet forums.,Harassment
+Keep ignoring my DMs and I will message every follower on your list tonight.,Harassment
+Blackmailing you with old voice clips unless you do what our group says.,Harassment
+We check your last seen status all night just to harass you online.,Harassment
+Everyone voted to kick you out because nobody tolerates your constant presence.,Harassment
+I know where you live and I will beat you up after the lab ends.,Threatening language
+"Watch your back when walking back to your hostel tonight, you will pay.",Threatening language
+I am going to break your bones and smash your laptop into pieces.,Threatening language
+You better withdraw your complaint or I will physically destroy you tomorrow.,Threatening language
+I will hunt you down outside campus gates and make sure you bleed.,Threatening language
+"Say one more word about me and I will kill you, I am not joking.",Threatening language
+Your life is in danger if you step foot in the cafeteria tomorrow.,Threatening language
+I have your hostel room number and my gang is coming with rods tonight.,Threatening language
+We will ambush you in the parking lot and put you in the hospital.,Threatening language
+I swear I will hurt you badly if you ever show your face near block C.,Threatening language
+"Next time I catch you alone on the stairs, you won't walk back up.",Threatening language
+Counting down the hours until I punch your teeth out behind the library.,Threatening language
+"If you report this chat, I will burn your bike and break your legs.",Threatening language
+Prepare to die if you show up at Monday's presentation.,Threatening language
+We are waiting outside your apartment building to jump you tonight.,Threatening language
+You just signed your own death warrant by crossing me online.,Threatening language
+Keep running your mouth and I will track you down and assault you.,Threatening language
+Better lock your dorm door tonight because we are coming after you.,Threatening language
+I will choke you until you pass out if you expose our message thread.,Threatening language
+You are going to end up in the emergency room before Friday morning.,Threatening language
+Bring protection tomorrow because I am going to wreck you physically.,Threatening language
+I know your home address and your family won't be safe either.,Threatening language
+Touch my files again and I will slit your tires and smash your face.,Threatening language
+Wait until dark; you will regret breathing the same air on campus.,Threatening language
+Sending my friends with weapons to teach you an unforgettable lesson.,Threatening language
+Say goodbye to your kneecaps if you show up near the sports ground.,Threatening language
+You won't survive this weekend if you don't pay what we demanded.,Threatening language
+I will drag you out of the auditorium and beat you unconscious.,Threatening language
+Look over your shoulder every night because violence is coming for you.,Threatening language
+I swear on everything I will harm you seriously after class dismisses.,Threatening language
+Step outside the hostel gate and watch how fast you get beaten down.,Threatening language
+We will break into your room and trash everything while hurting you.,Threatening language
+This is your final warning before I use physical force on you.,Threatening language
+You have 24 hours before someone throws acid or bricks at your window.,Threatening language
+Keep snitching and I will break your jaw and hospitalize you.,Threatening language
+Do not test my patience or I will choke the life out of you.,Threatening language
+Waiting by the back alley with bats ready for you after evening class.,Threatening language
+I promise you will leave campus in an ambulance before exams start.,Threatening language
+Cross my path one more time and I will knock you out cold.,Threatening language
+Your safety ends tonight; nobody can protect you from our retaliation.,Threatening language
+I am going to stab your tires and come after you physically tonight.,Threatening language
+Delete that video right now or my brothers will break every bone in your hand.,Threatening language
+Watch yourself on the train home; you won't reach safely.,Threatening language
+I will smash your phone and beat you bloody in front of everyone tomorrow.,Threatening language
+One more message and we are breaking down your door to fight you.,Threatening language
+I swear I will make you bleed in the parking garage after sunset.,Threatening language
+You are dead meat as soon as afternoon classes dismiss today.,Threatening language
+Come outside block D alone and see what weapons we brought for you.,Threatening language
+Threatening me back won't save you when we jump you tonight.,Threatening language
+"If you tell the dean, I will hunt your house down and hurt your folks.",Threatening language
+You will wake up in the hospital tomorrow if you dare enter exam hall B.,Threatening language
+Better run fast tonight because I am coming to beat you senseless.,Threatening language
+We will set fire to your scooter and break your ribs this evening.,Threatening language
+Keep talking online and see what physical violence waits outside.,Threatening language
+I am coming to your hostel floor right now to beat you up badly.,Threatening language
+People of your religion do not belong in this country or this university.,Hate-related language
+Filthy immigrant scum like you should be deported immediately.,Hate-related language
+You are an inferior degenerate because of your caste and ancestry.,Hate-related language
+All members of your religious community are violent criminals and traitors.,Hate-related language
+"People of your race should be wiped off the planet, pure vermin.",Hate-related language
+"Your ethnic group is inherently uncivilized, subhuman, and low-IQ.",Hate-related language
+"Go back to your village you dirty lower-caste peasant, stay beneath us.",Hate-related language
+We must ban religious minorities from enrolling in our technical institute.,Hate-related language
+"Women do not belong in computer engineering degrees, go back to domestic chores.",Hate-related language
+Your minority community ruined our culture and deserves systemic expulsion.,Hate-related language
+Foreign students from that region are dirty freeloaders who steal seats.,Hate-related language
+Gay and queer students are sick abominations who should be expelled from hostels.,Hate-related language
+"No respect for people born in that backward caste, they ruin merit.",Hate-related language
+Disabled students are useless burdens slowing down normal engineering classes.,Hate-related language
+Keep Muslims and minority groups out of campus leadership permanently.,Hate-related language
+Immigrants are parasites destroying local jobs and deserve total hatred.,Hate-related language
+Racially inferior outsiders should never share dormitories with locals.,Hate-related language
+Female coders lack the logical brain required for software engineering.,Hate-related language
+Your tribe and language are disgusting relics that deserve erasure.,Hate-related language
+Refugees are criminals by blood and should be locked outside the city.,Hate-related language
+Transgender individuals are mentally broken freaks who don't belong here.,Hate-related language
+Upper-caste superiority is natural; stop giving scholarships to lower castes.,Hate-related language
+That dark-skinned community looks ugly and primitive compared to us.,Hate-related language
+People practicing that faith are brainwashed fanatics who poison society.,Hate-related language
+"Women who speak up in tech are shrill, incompetent diversity hires.",Hate-related language
+Rural background students are illiterate animals unfit for city universities.,Hate-related language
+All people from that country are scammers and dishonest thieves.,Hate-related language
+Jewish students control everything unfairly and shouldn't be trusted.,Hate-related language
+Send those foreigners back in cages where their subhuman kind belongs.,Hate-related language
+Caste quotas only bring unqualified trash into engineering classrooms.,Hate-related language
+Homosexual people are a plague corrupting campus values.,Hate-related language
+Girls shouldn't get lab access; engineering is strictly a men's field.,Hate-related language
+Those minority worshippers are barbarians practicing backward rituals.,Hate-related language
+Immigrant families are toxic vermin draining national resources.,Hate-related language
+"Black students only got admitted out of charity, zero real talent.",Hate-related language
+People from that region smell awful and have disgusting backward habits.,Hate-related language
+Religious outsiders are rats infesting our proud traditions.,Hate-related language
+Queer clubs spread sickness and must be outlawed from campus completely.,Hate-related language
+Lower-caste families lack intelligence and dignity by birth.,Hate-related language
+That ethnic minority deserves every bit of hatred and discrimination they face.,Hate-related language
+Christian and minority groups shouldn't receive equal university housing.,Hate-related language
+"Women are too emotional for systems programming, stay out of IT batches.",Hate-related language
+Your bloodline is impure and subhuman compared to native citizens.,Hate-related language
+People from that southern race are naturally lazy and uncultured.,Hate-related language
+Ban foreign immigrants from speaking their disgusting native language in hostels.,Hate-related language
+Hindu or Muslim minorities both ruin purity; segregate campuses by creed.,Hate-related language
+Backward community students only steal seats meant for superior castes.,Hate-related language
+Mentally ill and disabled applicants don't deserve degrees at all.,Hate-related language
+Racism is justified when dealing with inferior tribal outsiders like you.,Hate-related language
+All people of your ethnicity are dishonest parasites sucking campus funds.,Hate-related language
+Trans women and queer peers are unnatural filth who must leave college.,Hate-related language
+Foreigners are genetic trash bringing disease into our hostels.,Hate-related language
+Stop hiring female professors; women belong only in cooking kitchens.,Hate-related language
+Every member of that religious minority is a violent extremist by nature.,Hate-related language
+People of your caste are born servants and never equal to educated leaders.,Hate-related language
