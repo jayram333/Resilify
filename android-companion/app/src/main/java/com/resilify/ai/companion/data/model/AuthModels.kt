@@ -17,7 +17,8 @@ data class UserDto(
     @SerializedName("id") val id: String,
     @SerializedName("name") val name: String,
     @SerializedName("email") val email: String,
-    @SerializedName("institution") val institution: String?,
-    @SerializedName("role") val role: String,
-    @SerializedName("dailyGoalHours") val dailyGoalHours: Float
+    @SerializedName("location") val location: String? = null,
+    @SerializedName("institution") val institution: String? = null,
+    @SerializedName("role") val role: String = "user",
+    @SerializedName("dailyGoalHours") val dailyGoalHours: Float = 4.0f
 )

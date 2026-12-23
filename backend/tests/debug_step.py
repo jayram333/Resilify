@@ -1,14 +1,14 @@
-import asyncio
+﻿import asyncio
 import os
 import sys
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 print("Step 0: importing app...")
-from backend.app.main import app
+from app.main import app
 print("Step 1: importing db_manager and auth_service...")
-from backend.app.database.connection import db_manager
-from backend.app.services.auth_service import auth_service
+from app.database.connection import db_manager
+from app.services.auth_service import auth_service
 from httpx import AsyncClient, ASGITransport
 
 async def main():

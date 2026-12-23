@@ -72,7 +72,7 @@ class LoginActivity : AppCompatActivity() {
 
             if (result.isSuccess) {
                 val user = result.getOrNull()?.user
-                Toast.makeText(this@LoginActivity, "Welcome, ${user?.name ?: "Student"}!", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this@LoginActivity, "Welcome, ${user?.name ?: "User"}!", Toast.LENGTH_SHORT).show()
 
                 // Kick off background periodic tracking
                 UsageSyncWorker.schedulePeriodicSync(applicationContext)

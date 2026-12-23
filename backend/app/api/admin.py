@@ -1,4 +1,4 @@
-import csv
+﻿import csv
 import io
 import uuid
 from datetime import datetime, timedelta, timezone
@@ -7,11 +7,11 @@ from typing import Any, Dict, List, Optional
 from fastapi import APIRouter, Depends, Header, HTTPException, Query, Response, status
 from pydantic import BaseModel
 
-from backend.app.database.connection import db_manager
-from backend.app.services.auth_service import auth_service, normalize_user_role, resolve_user_location
-from backend.app.services.recommendation_service import recommendation_service
-from backend.app.services.usage_service import usage_service, _record_seconds, _format_rounded_minutes
-from backend.app.services.wellbeing_service import wellbeing_service
+from app.database.connection import db_manager
+from app.services.auth_service import auth_service, normalize_user_role, resolve_user_location
+from app.services.recommendation_service import recommendation_service
+from app.services.usage_service import usage_service, _record_seconds, _format_rounded_minutes
+from app.services.wellbeing_service import wellbeing_service
 
 router = APIRouter(prefix="/admin", tags=["Administrator Dashboard"])
 

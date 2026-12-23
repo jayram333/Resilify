@@ -1,13 +1,13 @@
-import hmac
+﻿import hmac
 import re
 import uuid
 from datetime import datetime, timedelta
 from typing import Dict, Optional, Tuple
 from fastapi import HTTPException, status, Depends
 from fastapi.security import OAuth2PasswordBearer
-from backend.app.core.config import settings
-from backend.app.database.connection import db_manager
-from backend.app.core.security import (
+from app.core.config import settings
+from app.database.connection import db_manager
+from app.core.security import (
     hash_password,
     verify_password,
     is_legacy_password_hash,
@@ -20,9 +20,9 @@ from backend.app.core.security import (
     create_access_token,
     decode_access_token,
 )
-from backend.app.services.email_service import email_service
-from backend.app.services.notification_service import notification_service
-from backend.app.schemas.user import (
+from app.services.email_service import email_service
+from app.services.notification_service import notification_service
+from app.schemas.user import (
     UserRegister,
     RegisterVerifyOtpRequest,
     ResendOtpRequest,

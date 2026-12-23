@@ -1,11 +1,11 @@
-import uuid
+﻿import uuid
 from datetime import datetime
 from fastapi import APIRouter, Depends
-from backend.app.schemas.ai import SentimentRequest, SentimentResponse, CyberbullyingRequest, CyberbullyingResponse
-from backend.app.services.auth_service import auth_service
-from backend.app.ml.sentiment_service import sentiment_service
-from backend.app.ml.cyberbullying_service import cyberbullying_service
-from backend.app.database.connection import db_manager
+from app.schemas.ai import SentimentRequest, SentimentResponse, CyberbullyingRequest, CyberbullyingResponse
+from app.services.auth_service import auth_service
+from app.ml.sentiment_service import sentiment_service
+from app.ml.cyberbullying_service import cyberbullying_service
+from app.database.connection import db_manager
 
 router = APIRouter(prefix="/ai", tags=["AI & NLP Analysis"])
 

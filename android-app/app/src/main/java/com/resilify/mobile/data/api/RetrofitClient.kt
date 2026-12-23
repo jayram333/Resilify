@@ -1,6 +1,7 @@
 package com.resilify.mobile.data.api
 
 import android.content.Context
+import com.resilify.mobile.BuildConfig
 import com.resilify.mobile.data.repository.AuthRepository
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
@@ -22,7 +23,11 @@ object RetrofitClient {
             synchronized(this) {
                 currentBaseUrl = configuredUrl
                 val logging = HttpLoggingInterceptor().apply {
-                    level = HttpLoggingInterceptor.Level.BODY
+                    level = if (BuildConfig.DEBUG) {
+                        HttpLoggingInterceptor.Level.BODY
+                    } else {
+                        HttpLoggingInterceptor.Level.NONE
+                    }
                 }
 
                 val okHttpClient = OkHttpClient.Builder()

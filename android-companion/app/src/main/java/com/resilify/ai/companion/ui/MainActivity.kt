@@ -180,7 +180,7 @@ class MainActivity : AppCompatActivity() {
             binding.btnSyncNow.isEnabled = true
 
             if (res.isSuccess) {
-                Toast.makeText(this@MainActivity, "Synchronized ${res.getOrNull()?.syncedRecordsCount ?: 0} app records to Resilify Cloud!", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this@MainActivity, "Synchronized ${res.getOrNull()?.syncedCount ?: 0} app records to Resilify Cloud!", Toast.LENGTH_SHORT).show()
                 loadLocalStats()
             } else {
                 Toast.makeText(this@MainActivity, "Sync failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_LONG).show()

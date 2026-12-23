@@ -1,11 +1,11 @@
-from typing import Optional
+﻿from typing import Optional
 
 from fastapi import APIRouter, Depends, HTTPException, Query, status
 from pydantic import BaseModel, Field
 
-from backend.app.database.connection import db_manager
-from backend.app.services.auth_service import auth_service
-from backend.app.services.notification_service import (
+from app.database.connection import db_manager
+from app.services.auth_service import auth_service
+from app.services.notification_service import (
     VALID_NOTIFICATION_TYPES,
     notification_service,
 )

@@ -1,31 +1,48 @@
+import sys
+from pathlib import Path
 from contextlib import asynccontextmanager
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-from backend.app.core.config import settings
-from backend.app.database.connection import db_manager
-from backend.app.services.auth_service import auth_service
-from backend.app.services.assistant_service import assistant_service
+
+# Ensure backend directory is on sys.path both locally and in Vercel Serverless (Root Directory: backend)
+_BACKEND_ROOT = str(Path(__file__).resolve().parents[1])
+if _BACKEND_ROOT not in sys.path:
+    sys.path.insert(0, _BACKEND_ROOT)
+
+from app.core.config import settings
+from app.database.connection import db_manager
+from app.services.auth_service import auth_service
+from app.services.assistant_service import assistant_service
 
 # Routers
-from backend.app.api.auth import router as auth_router
-from backend.app.api.usage import router as usage_router
-from backend.app.api.ai import router as ai_router
-from backend.app.api.wellbeing import router as wellbeing_router
-from backend.app.api.recommendations import router as recommendations_router
-from backend.app.api.analytics import router as analytics_router
-from backend.app.api.assistant import router as assistant_router
-from backend.app.api.admin import router as admin_router
-from backend.app.api.notifications import router as notifications_router
+from app.api.auth import router as auth_router
+from app.api.usage import router as usage_router
+from app.api.ai import router as ai_router
+from app.api.wellbeing import router as wellbeing_router
+from app.api.recommendations import router as recommendations_router
+from app.api.analytics import router as analytics_router
+from app.api.assistant import router as assistant_router
+from app.api.admin import router as admin_router
+from app.api.notifications import router as notifications_router
+
+_startup_initialized = False
+
+
+async def ensure_runtime_ready() -> None:
+    global _startup_initialized
+    if not _startup_initialized or (db_manager.db is None and not db_manager.is_fallback):
+        settings.validate_runtime_security()
+        await db_manager.connect()
+        await auth_service.init_seed_users()
+        await db_manager.ensure_single_admin_index()
+        _startup_initialized = True
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     print("Initializing Resilify Backend Services...")
-    settings.validate_runtime_security()
-    await db_manager.connect()
-    await auth_service.init_seed_users()
-    await db_manager.ensure_single_admin_index()
+    await ensure_runtime_ready()
     yield
     print("Shutting down Resilify Backend Services...")
     await db_manager.disconnect()
@@ -47,6 +64,14 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.middleware("http")
+async def serverless_startup_guard(request: Request, call_next):
+    # Guarantees DB initialization in serverless environments that do not execute ASGI lifespan
+    if db_manager.db is None and not db_manager.is_fallback:
+        await ensure_runtime_ready()
+    return await call_next(request)
 
 # Register API Routers
 app.include_router(auth_router, prefix=settings.API_V1_STR)

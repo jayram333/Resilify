@@ -1,12 +1,15 @@
 import os
+import sys
 from pathlib import Path
 from typing import List
 from dotenv import load_dotenv
 from pydantic import ConfigDict
 from pydantic_settings import BaseSettings
 
-# Resolve backend/.env reliably regardless of current working directory
+# Resolve backend/ and backend/.env reliably regardless of current working directory
 BACKEND_DIR = Path(__file__).resolve().parents[2]
+if str(BACKEND_DIR) not in sys.path:
+    sys.path.insert(0, str(BACKEND_DIR))
 ENV_FILE_PATH = BACKEND_DIR / ".env"
 if ENV_FILE_PATH.exists():
     load_dotenv(dotenv_path=ENV_FILE_PATH, override=False)
@@ -31,19 +34,26 @@ def _parse_bool(val: str, default: bool = False) -> bool:
     return str(val).strip().lower() in ("true", "1", "yes", "on")
 
 
-def _parse_cors_origins(app_env: str) -> List[str]:
-    raw = os.getenv("CORS_ORIGINS", "")
+def _parse_cors_origins(app_env: str, frontend_url: str = "") -> List[str]:
+    raw = os.getenv("CORS_ORIGINS", "") or os.getenv("ALLOWED_ORIGINS", "")
+    origins: List[str] = []
     if raw.strip():
-        return [origin.strip() for origin in raw.split(",") if origin.strip()]
-    base = [
-        "http://localhost:3000",
-        "http://localhost:5173",
-        "http://127.0.0.1:3000",
-        "http://127.0.0.1:5173",
-    ]
-    if app_env != "production":
-        base.append("*")
-    return base
+        origins = [origin.strip().rstrip("/") for origin in raw.split(",") if origin.strip()]
+    else:
+        origins = [
+            "http://localhost:3000",
+            "http://localhost:5173",
+            "http://127.0.0.1:3000",
+            "http://127.0.0.1:5173",
+        ]
+        if app_env != "production":
+            origins.append("*")
+
+    cleaned_frontend = (frontend_url or "").strip().rstrip("/")
+    if cleaned_frontend and not is_placeholder_value(cleaned_frontend) and "*" not in origins:
+        if cleaned_frontend not in origins:
+            origins.append(cleaned_frontend)
+    return origins
 
 
 def is_placeholder_value(val: str) -> bool:
@@ -81,12 +91,13 @@ class Settings(BaseSettings):
     # SMTP / Email OTP Delivery Configuration
     SMTP_HOST: str = os.getenv("SMTP_HOST", "")
     SMTP_PORT: int = int(os.getenv("SMTP_PORT", "587"))
-    SMTP_USER: str = os.getenv("SMTP_USER", "")
+    SMTP_USER: str = os.getenv("SMTP_USER", "") or os.getenv("SMTP_EMAIL", "")
     SMTP_PASSWORD: str = os.getenv("SMTP_PASSWORD", "")
-    SMTP_FROM_EMAIL: str = os.getenv("SMTP_FROM_EMAIL", os.getenv("SMTP_USER", ""))
+    SMTP_FROM_EMAIL: str = os.getenv("SMTP_FROM_EMAIL", "") or (os.getenv("SMTP_USER", "") or os.getenv("SMTP_EMAIL", ""))
     SMTP_FROM_NAME: str = os.getenv("SMTP_FROM_NAME", "Resilify Security")
     SMTP_USE_TLS: bool = _parse_bool(os.getenv("SMTP_USE_TLS"), default=True)
     SMTP_USE_SSL: bool = _parse_bool(os.getenv("SMTP_USE_SSL"), default=False)
+    FRONTEND_URL: str = os.getenv("FRONTEND_URL", "http://localhost:5173").strip().rstrip("/")
 
     # OTP Security Policies
     OTP_EXPIRY_MINUTES: int = int(os.getenv("OTP_EXPIRY_MINUTES", "5"))
@@ -120,7 +131,8 @@ class Settings(BaseSettings):
 
     # CORS
     CORS_ORIGINS: List[str] = _parse_cors_origins(
-        os.getenv("APP_ENV", os.getenv("ENVIRONMENT", "development")).lower()
+        os.getenv("APP_ENV", os.getenv("ENVIRONMENT", "development")).lower(),
+        os.getenv("FRONTEND_URL", ""),
     )
 
     def get_configured_admin_email(self) -> str:

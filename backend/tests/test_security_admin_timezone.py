@@ -6,14 +6,14 @@ from datetime import datetime, date, timedelta, timezone
 from zoneinfo import ZoneInfo
 from httpx import AsyncClient, ASGITransport
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
-import backend.app.database.connection as db_conn
-from backend.app.main import app
-from backend.app.core.config import settings
-from backend.app.services.auth_service import auth_service
-from backend.app.services.email_service import email_service
-from backend.app.services import auth_service as auth_service_mod
+import app.database.connection as db_conn
+from app.main import app
+from app.core.config import settings
+from app.services.auth_service import auth_service
+from app.services.email_service import email_service
+from app.services import auth_service as auth_service_mod
 
 
 async def run_comprehensive_tests():
@@ -30,7 +30,7 @@ async def run_comprehensive_tests():
             # 0. Verify PyMongo AsyncMongoClient driver (Motor removed) and pathlib backend/.env loading
             from pymongo import AsyncMongoClient
             assert db_conn.AsyncMongoClient is AsyncMongoClient
-            from backend.app.core.config import ENV_FILE_PATH
+            from app.core.config import ENV_FILE_PATH
             assert ENV_FILE_PATH.name == ".env" and ENV_FILE_PATH.parent.name == "backend"
             print("[PASS 0] Official PyMongo AsyncMongoClient & pathlib backend/.env resolution verified.")
 
@@ -526,7 +526,7 @@ async def run_comprehensive_tests():
                 print("[PASS 10] Admin daily reports, CSV/PDF exports, platform analytics, and immutable audit logs verified.")
 
                 # 11. Unified Notifications & FCM Token Registration / Invalid Token Cleanup / Isolation
-                from backend.app.services.notification_service import notification_service
+                from app.services.notification_service import notification_service
                 fcm_reg = await ac.post("/api/notifications/fcm/register", json={
                     "deviceId": "pixel-tz-test",
                     "fcmToken": "dummy-fcm-token-alice-123456",
@@ -681,7 +681,7 @@ async def run_comprehensive_tests():
                 assert email_status.status_code == 200
                 assert "configured" in email_status.json()
 
-                from backend.app.services.assistant_service import assistant_service
+                from app.services.assistant_service import assistant_service
                 orig_gem_key = settings.LLM_API_KEY
                 try:
                     settings.LLM_API_KEY = "YOUR_GEMINI_API_KEY"
@@ -719,8 +719,8 @@ async def run_comprehensive_tests():
                 print("[PASS 14] Notification diagnostics, SMTP placeholder guard, and Gemini SDK + fallback verified.")
 
                 # 15. ML Sentiment & Cyberbullying Validation (Real Probabilities, Negations, 5 Categories, Fail-Closed 503)
-                from backend.app.ml.sentiment_service import sentiment_service
-                from backend.app.ml.cyberbullying_service import cyberbullying_service
+                from app.ml.sentiment_service import sentiment_service
+                from app.ml.cyberbullying_service import cyberbullying_service
 
                 # Sentiment: positive, negative (with negations), neutral
                 s_pos = await ac.post("/api/ai/sentiment/analyze", json={
@@ -846,25 +846,30 @@ async def run_comprehensive_tests():
                 assert relogin_disabled.json()["user"]["role"] == "user"
                 assert (await ac.get("/api/admin/dashboard", headers={"Authorization": f"Bearer {relogin_disabled.json()['access_token']}"})).status_code == 403
 
-                # 16d. Production rejects dev demo credentials even if ENABLE_DEV_DEMO_ADMIN=True unless explicitly in .env
+                # 16d. Production rejects dev demo credentials and blocks JSON fallback when MongoDB is disconnected
                 settings.APP_ENV = "production"
                 settings.ENABLE_DEV_DEMO_ADMIN = True
-                await auth_service.init_seed_users()
+                assert settings.is_dev_demo_admin_allowed() is False
+                assert settings.is_dev_demo_admin_active() is False
+                assert settings.get_effective_admin_config() is None
                 opts_prod = await ac.get("/api/auth/login-options")
                 assert opts_prod.status_code == 200
                 assert opts_prod.json()["devAdminDemoEnabled"] is False
                 assert opts_prod.json()["environment"] == "production"
+                assert opts_prod.json()["adminConfigured"] is False
+                try:
+                    db_conn.db_manager.get_collection("users")
+                    raise AssertionError("Expected RuntimeError when production accesses fallback DB")
+                except RuntimeError as prod_db_err:
+                    assert "JSON fallback is disabled" in str(prod_db_err)
+
+                # With valid production admin bootstrap configured, only .env admin is effective (never dev demo)
+                settings.ADMIN_BOOTSTRAP_EMAIL = "fixed.admin@resilify.test"
+                settings.ADMIN_BOOTSTRAP_PASSWORD = "FixedAdmin@Secure2026!"
                 assert settings.is_dev_demo_admin_active() is False
-                admins_prod_none = await users_tmp.find({"role": "admin"}).to_list(length=None)
-                assert len(admins_prod_none) == 0
-                assert (await ac.get("/api/admin/dashboard", headers=dev_admin_headers)).status_code in (401, 403)
-                relogin_prod = await ac.post("/api/auth/login", json={
-                    "email": "23l31a12d7@gmail.com",
-                    "password": "Admin@333",
-                })
-                assert relogin_prod.status_code == 200
-                assert relogin_prod.json()["user"]["role"] == "user"
-                assert (await ac.get("/api/admin/dashboard", headers={"Authorization": f"Bearer {relogin_prod.json()['access_token']}"})).status_code == 403
+                assert settings.get_effective_admin_email() == "fixed.admin@resilify.test"
+                settings.ADMIN_BOOTSTRAP_EMAIL = orig_admin_email
+                settings.ADMIN_BOOTSTRAP_PASSWORD = orig_admin_pwd
                 print("[PASS 16] Admin login options, dev demo precedence, disable flag, and production rejection verified.")
 
                 # 17. Persistent Data Storage: Location Search, Wellbeing Assessment, Recommendations Toggle & Privacy Settings

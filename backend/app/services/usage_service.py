@@ -1,11 +1,11 @@
-import secrets
+﻿import secrets
 import uuid
 from datetime import datetime, date, timedelta, timezone
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from typing import List, Dict, Any, Optional, Tuple
-from backend.app.database.connection import db_manager
-from backend.app.services.notification_service import notification_service
-from backend.app.schemas.usage import (
+from app.database.connection import db_manager
+from app.services.notification_service import notification_service
+from app.schemas.usage import (
     UsageCreate,
     MobileSyncRequest,
     DeviceRegisterRequest,
@@ -977,8 +977,8 @@ class UsageService:
             appVersion="1.0.0",
         ))
 
-        from backend.app.core.security import create_access_token
-        from backend.app.services.auth_service import normalize_user_role, resolve_user_location
+        from app.core.security import create_access_token
+        from app.services.auth_service import normalize_user_role, resolve_user_location
         real_user_id = str(user.get("_id") or user.get("id", user_id))
         resolved_role = normalize_user_role(user.get("role"))
         access_token = create_access_token(data={

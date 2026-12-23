@@ -1,7 +1,7 @@
-from fastapi import APIRouter, Depends
-from backend.app.core.config import settings
-from backend.app.services.email_service import email_service
-from backend.app.schemas.user import (
+﻿from fastapi import APIRouter, Depends
+from app.core.config import settings
+from app.services.email_service import email_service
+from app.schemas.user import (
     UserRegister,
     RegisterVerifyOtpRequest,
     ResendOtpRequest,
@@ -12,7 +12,7 @@ from backend.app.schemas.user import (
     ForgotPasswordVerifyOtpRequest,
     ResetPasswordRequest,
 )
-from backend.app.services.auth_service import auth_service
+from app.services.auth_service import auth_service
 
 router = APIRouter(prefix="/auth", tags=["Authentication"])
 

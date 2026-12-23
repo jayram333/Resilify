@@ -1,7 +1,7 @@
-import asyncio
+﻿import asyncio
 from typing import Optional
 
-from backend.app.core.config import is_placeholder_value, settings
+from app.core.config import is_placeholder_value, settings
 
 
 class AssistantService:
@@ -143,9 +143,9 @@ class AssistantService:
         elif any(w in q for w in ["20-20-20", "eye", "strain", "headache", "screen fatigue"]):
             reply = (
                 "The 20-20-20 Rule is an optometrist-verified technique to prevent digital eye strain:\n"
-                "• Every 20 minutes of continuous screen viewing,\n"
-                "• Shift your eyes to look at an object at least 20 feet (6 meters) away,\n"
-                "• Hold your gaze for a minimum of 20 seconds.\n"
+                "â€¢ Every 20 minutes of continuous screen viewing,\n"
+                "â€¢ Shift your eyes to look at an object at least 20 feet (6 meters) away,\n"
+                "â€¢ Hold your gaze for a minimum of 20 seconds.\n"
                 "This relaxes the ciliary muscles in your eyes and prevents dry-eye syndrome during long work or study blocks."
             )
             mode = "Ergonomic Wellness Protocol"
@@ -153,9 +153,9 @@ class AssistantService:
         elif any(w in q for w in ["sleep", "night", "bed", "doomscroll", "insomnia"]):
             reply = (
                 "To curb late-night doomscrolling and improve healthy sleep quality:\n"
-                "1. Implement a 'Digital Curfew' 45–60 minutes prior to your target sleep time.\n"
+                "1. Implement a 'Digital Curfew' 45â€“60 minutes prior to your target sleep time.\n"
                 "2. Charge your mobile phone outside arm's reach or in another corner of the room.\n"
-                "3. Enable monochrome / grayscale display mode after 9:30 PM — removing vibrant colors significantly lowers dopamine stimulation.\n"
+                "3. Enable monochrome / grayscale display mode after 9:30 PM â€” removing vibrant colors significantly lowers dopamine stimulation.\n"
                 "4. Replace phone scrolling with a physical book or relaxing breathing routine."
             )
             mode = "Sleep Hygiene & Habit Strategy"
@@ -173,19 +173,19 @@ class AssistantService:
         elif any(w in q for w in ["burnout", "overwhelm", "stress", "anxious", "exhaust"]):
             reply = (
                 "Recognizing and mitigating digital burnout:\n"
-                "• Symptoms: Persistent fatigue, irritability upon receiving notifications, inability to focus on deep work.\n"
-                "• Micro-Detox: Schedule half-day digital sabbaticals on weekends without checking messaging channels.\n"
-                "• Connect offline: Meet friends or colleagues for an in-person coffee or walk rather than endless group chat threads.\n"
-                "• Confidential support: Trained mental health and wellbeing professionals are available through Tele-MANAS (14416) or local healthcare providers."
+                "â€¢ Symptoms: Persistent fatigue, irritability upon receiving notifications, inability to focus on deep work.\n"
+                "â€¢ Micro-Detox: Schedule half-day digital sabbaticals on weekends without checking messaging channels.\n"
+                "â€¢ Connect offline: Meet friends or colleagues for an in-person coffee or walk rather than endless group chat threads.\n"
+                "â€¢ Confidential support: Trained mental health and wellbeing professionals are available through Tele-MANAS (14416) or local healthcare providers."
             )
             mode = "Cognitive Resilience Strategy"
 
         else:
             reply = (
                 "Digital wellbeing is about intentional technology use rather than passive consumption.\n"
-                "• Monitor your daily hours with the Usage Tracker.\n"
-                "• Check message tonality with the AI Sentiment and Cyberbullying Shield.\n"
-                "• Follow your custom recommendations to maintain a healthy digital-life balance.\n\n"
+                "â€¢ Monitor your daily hours with the Usage Tracker.\n"
+                "â€¢ Check message tonality with the AI Sentiment and Cyberbullying Shield.\n"
+                "â€¢ Follow your custom recommendations to maintain a healthy digital-life balance.\n\n"
                 "Feel free to ask specific questions about dealing with toxic online comments, eye strain, or sleep habits!"
             )
             mode = "Evidence-Based Resilience Knowledge Base"

@@ -1,8 +1,18 @@
 import axios from 'axios';
 
+const normalizeConfiguredApiUrl = (rawUrl) => {
+  const trimmed = String(rawUrl || '').trim().replace(/\/+$/, '');
+  if (!trimmed) return '';
+  if (trimmed.endsWith('/api')) {
+    return trimmed;
+  }
+  return `${trimmed}/api`;
+};
+
 const resolveApiBaseUrl = () => {
   if (import.meta.env.VITE_API_URL) {
-    return import.meta.env.VITE_API_URL;
+    const normalized = normalizeConfiguredApiUrl(import.meta.env.VITE_API_URL);
+    if (normalized) return normalized;
   }
   if (typeof window !== 'undefined' && window.location) {
     const protocol = window.location.protocol === 'https:' ? 'https:' : 'http:';
@@ -54,7 +64,9 @@ api.interceptors.response.use(
       if (!currentPath.includes('/login') && !currentPath.includes('/register') && !currentPath.includes('/forgot-password')) {
         localStorage.removeItem('token');
         localStorage.removeItem('user');
-        window.location.href = '/login?expired=true';
+        window.location.href = currentPath.startsWith('/admin')
+          ? '/admin/login?expired=true'
+          : '/login?expired=true';
       }
     }
     return Promise.reject(error);

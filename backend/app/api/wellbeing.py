@@ -1,11 +1,11 @@
-from datetime import date, timedelta
+﻿from datetime import date, timedelta
 from typing import Optional
 from fastapi import APIRouter, Depends, Header
-from backend.app.schemas.wellbeing import WellbeingScoreResponse, WellbeingRecalculateRequest
-from backend.app.services.auth_service import auth_service
-from backend.app.services.wellbeing_service import wellbeing_service
-from backend.app.services.usage_service import usage_service
-from backend.app.database.connection import db_manager
+from app.schemas.wellbeing import WellbeingScoreResponse, WellbeingRecalculateRequest
+from app.services.auth_service import auth_service
+from app.services.wellbeing_service import wellbeing_service
+from app.services.usage_service import usage_service
+from app.database.connection import db_manager
 
 router = APIRouter(prefix="/wellbeing", tags=["Digital Wellbeing Score"])
 

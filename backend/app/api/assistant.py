@@ -1,7 +1,7 @@
-from fastapi import APIRouter, Depends
-from backend.app.schemas.assistant import ChatRequest, ChatResponse
-from backend.app.services.auth_service import auth_service
-from backend.app.services.assistant_service import assistant_service
+﻿from fastapi import APIRouter, Depends
+from app.schemas.assistant import ChatRequest, ChatResponse
+from app.services.auth_service import auth_service
+from app.services.assistant_service import assistant_service
 
 router = APIRouter(prefix="/assistant", tags=["Digital Wellness Assistant"])
 

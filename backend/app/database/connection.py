@@ -2,14 +2,19 @@ import asyncio
 import json
 import os
 import re
+import tempfile
 import uuid
 from typing import Dict, List, Optional
 from pymongo import AsyncMongoClient
-from backend.app.core.config import settings, is_placeholder_value
+from app.core.config import settings, is_placeholder_value
 
-# Local development fallback store directory (existing user JSON records preserved)
+# Local development fallback store directory (use writable temp directory on read-only serverless runtimes)
 DATA_DIR = os.path.join(os.path.dirname(__file__), "storage")
-os.makedirs(DATA_DIR, exist_ok=True)
+try:
+    os.makedirs(DATA_DIR, exist_ok=True)
+except OSError:
+    DATA_DIR = os.path.join(tempfile.gettempdir(), "resilify_storage")
+    os.makedirs(DATA_DIR, exist_ok=True)
 
 
 class UnifiedAsyncCursor:
@@ -518,6 +523,10 @@ class DatabaseManager:
     def get_collection(self, name: str):
         if not self.is_fallback and self.db is not None:
             return PyMongoCollectionAdapter(self.db[name])
+        if settings.APP_ENV == "production" or not settings.ALLOW_JSON_FALLBACK:
+            raise RuntimeError(
+                "MongoDB database connection is not active and JSON fallback is disabled."
+            )
         if name not in self._fallback_collections:
             self._fallback_collections[name] = FallbackCollection(name)
         return self._fallback_collections[name]

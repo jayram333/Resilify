@@ -1,14 +1,14 @@
-from fastapi import APIRouter, Depends, Header, Query
+﻿from fastapi import APIRouter, Depends, Header, Query
 from fastapi.responses import StreamingResponse
 from datetime import date, timedelta
 from typing import Optional
-from backend.app.schemas.analytics import DashboardAnalyticsResponse
-from backend.app.services.auth_service import auth_service
-from backend.app.services.usage_service import usage_service, _record_seconds, _format_rounded_minutes
-from backend.app.services.wellbeing_service import wellbeing_service
-from backend.app.services.recommendation_service import recommendation_service
-from backend.app.services.pdf_service import pdf_report_service
-from backend.app.database.connection import db_manager
+from app.schemas.analytics import DashboardAnalyticsResponse
+from app.services.auth_service import auth_service
+from app.services.usage_service import usage_service, _record_seconds, _format_rounded_minutes
+from app.services.wellbeing_service import wellbeing_service
+from app.services.recommendation_service import recommendation_service
+from app.services.pdf_service import pdf_report_service
+from app.database.connection import db_manager
 
 router = APIRouter(prefix="/analytics", tags=["Analytics & Reports"])
 

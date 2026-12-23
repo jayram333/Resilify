@@ -1,10 +1,10 @@
-import asyncio
+﻿import asyncio
 import smtplib
 import ssl
 from email.message import EmailMessage
 from typing import List, Optional, Tuple
 from fastapi import HTTPException, status
-from backend.app.core.config import is_placeholder_value, settings
+from app.core.config import is_placeholder_value, settings
 
 
 class EmailService:

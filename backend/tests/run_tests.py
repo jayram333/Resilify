@@ -1,14 +1,14 @@
-import asyncio
+﻿import asyncio
 import sys
 import os
 import tempfile
 from httpx import AsyncClient, ASGITransport
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
-import backend.app.database.connection as db_conn
-from backend.app.main import app
-from backend.app.database.connection import db_manager
-from backend.app.services.auth_service import auth_service
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+import app.database.connection as db_conn
+from app.main import app
+from app.database.connection import db_manager
+from app.services.auth_service import auth_service
 
 async def run_all_tests():
     print("=== STARTING FULL STACK BACKEND TEST SUITE ===")
@@ -135,7 +135,7 @@ async def _run_suite():
         })
         assert legacy_adm_login.status_code in (401, 403), "Legacy demo admin should not exist!"
 
-        from backend.app.core.config import settings
+        from app.core.config import settings
         admin_cfg = settings.get_effective_admin_config()
         if admin_cfg:
             eff_email, eff_pass, _ = admin_cfg

@@ -1,4 +1,4 @@
-import hashlib
+﻿import hashlib
 import hmac
 import os
 import re
@@ -6,7 +6,7 @@ import secrets
 from datetime import datetime, timedelta
 from typing import Optional, Tuple
 from jose import jwt
-from backend.app.core.config import settings
+from app.core.config import settings
 
 LEGACY_STATIC_SALT = "resilify_salt_academic_2026"
 

@@ -1,6 +1,6 @@
-from fastapi import APIRouter, Depends, HTTPException, Query, Header
+﻿from fastapi import APIRouter, Depends, HTTPException, Query, Header
 from typing import List, Optional
-from backend.app.schemas.usage import (
+from app.schemas.usage import (
     UsageCreate,
     UsageResponse,
     MobileSyncRequest,
@@ -17,8 +17,8 @@ from backend.app.schemas.usage import (
     PairingRequest,
     DailyUsageSummaryResponse,
 )
-from backend.app.services.auth_service import auth_service
-from backend.app.services.usage_service import usage_service
+from app.services.auth_service import auth_service
+from app.services.usage_service import usage_service
 
 router = APIRouter(prefix="/usage", tags=["Digital Usage Tracker & Android Sync"])
 

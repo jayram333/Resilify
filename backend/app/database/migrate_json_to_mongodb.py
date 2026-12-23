@@ -3,9 +3,9 @@ Safe, non-destructive utility to migrate local JSON fallback storage files
 (backend/app/database/storage/*.json) into MongoDB Atlas without overwriting
 or deleting existing MongoDB or JSON records.
 
-Usage:
-    python -m backend.app.database.migrate_json_to_mongodb --dry-run
-    python -m backend.app.database.migrate_json_to_mongodb
+Usage (from backend/ directory):
+    python -m app.database.migrate_json_to_mongodb --dry-run
+    python -m app.database.migrate_json_to_mongodb
 """
 
 import argparse
@@ -13,8 +13,8 @@ import asyncio
 import json
 import os
 from datetime import datetime, timezone
-from backend.app.core.config import settings
-from backend.app.database.connection import DATA_DIR, db_manager
+from app.core.config import settings
+from app.database.connection import DATA_DIR, db_manager
 
 
 async def migrate_json_to_mongodb(dry_run: bool = False) -> dict:

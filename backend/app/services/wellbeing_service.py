@@ -1,7 +1,7 @@
-from typing import Any, Dict, List, Optional
+﻿from typing import Any, Dict, List, Optional
 from datetime import datetime
-from backend.app.services.usage_service import usage_service
-from backend.app.database.connection import db_manager
+from app.services.usage_service import usage_service
+from app.database.connection import db_manager
 
 
 class WellbeingService:

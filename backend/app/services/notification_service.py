@@ -1,4 +1,4 @@
-import json
+﻿import json
 import os
 import time
 import uuid
@@ -8,8 +8,8 @@ from typing import Any, Dict, List, Optional
 import httpx
 from jose import jwt as jose_jwt
 
-from backend.app.core.config import BACKEND_DIR, is_placeholder_value, settings
-from backend.app.database.connection import db_manager
+from app.core.config import BACKEND_DIR, is_placeholder_value, settings
+from app.database.connection import db_manager
 
 VALID_NOTIFICATION_TYPES = {
     "screen_time_alert",

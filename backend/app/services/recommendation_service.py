@@ -1,8 +1,8 @@
-from datetime import datetime
+﻿from datetime import datetime
 from typing import List, Dict, Any
-from backend.app.database.connection import db_manager
-from backend.app.services.usage_service import usage_service
-from backend.app.services.wellbeing_service import wellbeing_service
+from app.database.connection import db_manager
+from app.services.usage_service import usage_service
+from app.services.wellbeing_service import wellbeing_service
 
 
 class RecommendationService:

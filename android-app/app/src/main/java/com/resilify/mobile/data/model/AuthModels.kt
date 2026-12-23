@@ -17,8 +17,9 @@ data class UserDto(
     @SerializedName("id") val id: String,
     @SerializedName("name") val name: String,
     @SerializedName("email") val email: String,
+    @SerializedName("location") val location: String? = null,
     @SerializedName("institution") val institution: String? = null,
-    @SerializedName("role") val role: String = "student"
+    @SerializedName("role") val role: String = "user"
 )
 
 data class AuthResponse(

@@ -2,10 +2,13 @@ import os
 import joblib
 import numpy as np
 from fastapi import HTTPException, status
-from ml_models.preprocessing.text_cleaner import clean_text
+from app.ml.text_cleaner import clean_text
 
-MODEL_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../ml_models/saved_models/sentiment_model.joblib"))
-VEC_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../ml_models/saved_models/sentiment_vectorizer.joblib"))
+_LOCAL_MODEL_DIR = os.path.join(os.path.dirname(__file__), "saved_models")
+_LEGACY_MODEL_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../ml_models/saved_models"))
+_MODEL_DIR = _LOCAL_MODEL_DIR if os.path.isdir(_LOCAL_MODEL_DIR) else _LEGACY_MODEL_DIR
+MODEL_PATH = os.path.join(_MODEL_DIR, "sentiment_model.joblib")
+VEC_PATH = os.path.join(_MODEL_DIR, "sentiment_vectorizer.joblib")
 EXPECTED_CLASSES = {"positive", "neutral", "negative"}
 
 
