@@ -551,4 +551,10 @@ No static UI screenshots are stored in this repository yet. After running the fr
 
 ## 25. License
 
-No standalone `LICENSE` file is currently included in this repository. Released for educational, academic evaluation, and portfolio demonstration purposes unless a formal license is added by the repository owner.
+This project is for Educational purpose.
+
+👤 Author JAY RAM
+
+B.Tech – Information Technology | Frontend Developer | Backend Learner | Github:- https://github.com/jayram333
+
+⭐ If you like this project, don't forget to Star the repository.
